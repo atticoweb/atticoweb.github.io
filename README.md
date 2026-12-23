@@ -1,13 +1,27 @@
 ﻿# ATTICOWEB 🚀
 
-Site institucional, portfólio comercial e vitrine de desenvolvimento web da ATTICOWEB, focado em alta performance, boas práticas técnicas e design moderno.
+**Transformamos ideias em experiências digitais.**
 
-🔗 **Demonstração Online:** [https://kayque2203.github.io/atticoweb/](https://kayque2203.github.io/atticoweb/)
+Desenvolvemos sites modernos, estratégicos e profissionais para empresas que desejam fortalecer sua presença digital.
 
-## 🛠️ Tecnologias Utilizadas
-- **HTML5 & CSS3**: Arquitetura limpa e zero-dependency.
-- **Vanilla JavaScript**: Interatividade leve e sem dependências pesadas.
-- **GitHub Actions & Pages**: CI/CD automatizado para publicação contínua.
+🌐 **Acesse nosso site oficial:**  
+https://atticoweb.github.io/
 
-## 📱 Responsividade
-Totalmente otimizado para dispositivos móveis, tablets e computadores, garantindo excelente experiência de navegação e carregamento rápido.
+---
+
+## 💻 Sobre a ATTICOWEB
+
+A ATTICOWEB é focada no desenvolvimento de experiências digitais, criando soluções que valorizam marcas, apresentam negócios e aproximam empresas de seus clientes.
+
+## 🛠️ Tecnologias utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+- Git e GitHub
+
+## 🚀 Projetos
+
+Confira nosso portfólio e conheça alguns dos projetos desenvolvidos pela ATTICOWEB.
+
+**Site oficial:** https://atticoweb.github.io/
