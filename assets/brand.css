@@ -1,0 +1,26 @@
+/* Identidade ATTICO: preto, azul escuro e prata */
+:root{--bg:#000;--card:#070d1c;--blue:#1e6bff;--line:#3b6fd633;--mut:#a9b1c4}
+body{background:#000}
+body::before,body::after{content:"";position:fixed;z-index:-1;pointer-events:none;width:120vmax;height:70vmax;border-radius:50%;border-top:1px solid #1e6bff55;background:radial-gradient(ellipse at top,#0d2a6655,transparent 60%)}
+body::before{top:55%;left:-50vmax;transform:rotate(24deg)}
+body::after{top:-48vmax;right:-60vmax;transform:rotate(205deg)}
+header{background:#000000e6}
+nav{background:#000}
+@media(min-width:821px){nav{background:none}}
+.brand{width:44px;height:44px;mix-blend-mode:screen}
+.logo span{letter-spacing:.14em;color:#d9dce3}
+h1,.hero h1{background:linear-gradient(180deg,#fff 40%,#aab4c8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.orb{display:grid;place-items:center;background:radial-gradient(circle,#0d2a6688,transparent 68%)}
+.orb img{width:min(100%,460px);height:auto;mix-blend-mode:screen;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px);filter:brightness(1.18)}}
+.card,dialog{background:linear-gradient(160deg,#0a142b,#03060e 70%)}
+.card{transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);border-color:#1e6bffaa;box-shadow:0 12px 36px #0d2a6688}
+.btn{box-shadow:0 0 22px #1e6bff44}
+.btn:active{transform:scale(.97)}
+.btn.ghost{box-shadow:none}
+.cta{background:radial-gradient(ellipse at top,#0d2a66,#03060e 70%);border:1px solid var(--line)}
+h2::after{content:"";display:block;width:64px;height:2px;margin-top:14px;background:linear-gradient(90deg,#1e6bff,transparent)}
+.cta h2::after,dialog h2::after{margin-inline:auto}
+.tech-badges .tech-badge{background:#1e6bff1a;color:#8db4ff;border-color:#1e6bff44}
+@media(max-width:820px){.orb{order:-1}.orb img{width:min(72%,300px)}}
